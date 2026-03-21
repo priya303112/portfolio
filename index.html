@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Priya's Colourful Portfolio</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Poppins', sans-serif;
+      /* Gradient background with animation */
+      background: linear-gradient(135deg, #ff9a9e, #add8e6); /* Pink + Light Blue */
+      background-size: 400% 400%;
+      animation: gradientBG 10s ease infinite;
+      color: #333;
+    }
+
+    @keyframes gradientBG {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    nav {
+      background: rgba(255, 255, 255, 0.2);
+      padding: 15px;
+      text-align: center;
+      position: sticky;
+      top: 0;
+    }
+
+    nav a {
+      margin: 0 15px;
+      text-decoration: none;
+      color: #fff;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    nav a:hover {
+      color: #ffeb3b;
+    }
+
+    header {
+      text-align: center;
+      padding: 80px 20px;
+      color: #fff;
+    }
+
+    header h1 {
+      font-size: 3em;
+    }
+
+    header h2 {
+      font-size: 1.5em;
+      margin-top: 10px;
+    }
+
+    section {
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    .skills button {
+      background: purple;
+      color: #fff;
+      border: none;
+      padding: 10px 20px;
+      margin: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    .skills button:hover {
+      background: #ff4081;
+    }
+
+    .projects {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .project-card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      width: 250px;
+      transition: transform 0.3s;
+    }
+
+    .project-card:hover {
+      transform: scale(1.05);
+    }
+
+    #contact a {
+      text-decoration: none;
+      color: #6a1b9a; /* Purple shade for links */
+      font-weight: bold;
+      transition: 0.3s;
+    }
+
+    #contact a:hover {
+      text-decoration: underline;
+      color: #ff4081; /* Pink highlight on hover */
+    }
+
+    footer {
+      background: rgba(255, 255, 255, 0.2);
+      text-align: center;
+      padding: 20px;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <nav>
+    <a href="#about">About</a>
+    <a href="#skills">Skills</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <header>
+    <h1>Hi, I'm Priya 🌸</h1>
+    <h2>Creative Web Developer</h2>
+  </header>
+
+  <section id="about">
+    <h2>About Me ✨</h2>
+    <p>
+      Hyy!guys..👋, I’m Priya — a Creative Web Developer 💻 who loves building 
+      colourful 🎨, modern 🌈 and interactive websites.  
+      Designing beautiful layouts, writing clean code 🧩 and adding smooth 
+      animations 🎬 are the things that truly excite me.  
+      For me, coding is not just work, it’s an art 🎭 where I mix creativity ✨ 
+      with logic to craft experiences that people remember 💕.  
+      Passion ❤️ + Dedication 🚀 + Fun 😄 — that’s my vibe!
+    </p>
+  </section>
+
+  <section id="skills" class="skills">
+    <h2>My Skills 🚀</h2>
+    <p>
+      Web development is my passion ❤️. Mujhe front-end design 🎨 aur 
+      interactive features ⚡ create karna sabse zyada pasand hai.  
+      Ye meri core skills hain jo har project ko unique banati hain:
+    </p>
+    <div>
+      <button>💻 HTML – Strong base for web structure</button>
+      <button>🎨 CSS – Stylish layouts & colourful designs</button>
+      <button>⚡ JavaScript – Dynamic & interactive features</button>
+      <button>⚛️ React – Modern UI & smooth performance</button>
+    </div>
+    <p>
+      Har skill ke saath main creativity ✨ + logic 🧠 ka perfect combo use karti hoon,  
+      taaki websites sirf functional hi nahi, balki attractive aur memorable bhi ho! 🌈💕
+    </p>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project-card">🌟 Portfolio Website</div>
+      <div class="project-card">🛒 E-commerce App</div>
+      <div class="project-card">✍️ Blog Platform</div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me 📞</h2>
+    <p>📱 Phone: <a href="tel:9929989786">9929989786</a></p>
+    <p>📧 Email: <a href="mailto:priya300833@gmail.com">priya300833@gmail.com</a></p>
+    <p>💼 LinkedIn: <a href="https://www.linkedin.com/in/priya-priya-837aa63a0" target="_blank">www.linkedin.com/in/priya-priya-837aa63a0</a></p>
+    <p>🐙 GitHub: <a href="https://github.com/priya303112" target="_blank">github.com/priya303112</a></p>
+  </section>
+
+  <footer>
+    © 2026 Priya | Made with ❤️  
+    <br><br>
+    <span style="font-style: italic; color:#6a1b9a; font-weight:bold;">
+      ✨ When you free, please visit my website ✨
+    </span>
+  </footer>
+
+</body>
+</html>
